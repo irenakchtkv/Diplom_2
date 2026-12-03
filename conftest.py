@@ -38,6 +38,8 @@ def get_ingredients(api_client):
     for ingredient in ingredients_list[:3]:
         ingredients_ids.append(ingredient["_id"])
 
+    assert len(ingredients_ids) == 3
+
     return ingredients_ids
 
 @pytest.fixture
@@ -47,4 +49,5 @@ def cleanup_user(api_client):
     yield tokens
 
     for token in tokens:
-        api_client.delete_user(token)
+        if token:
+            api_client.delete_user(token)

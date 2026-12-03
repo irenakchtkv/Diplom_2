@@ -1,0 +1,1 @@
+{"uuid": "7dfcf589-415d-42b5-8069-43c9c6e28495", "befores": [{"name": "ingredients_amount", "status": "passed", "start": 1796328315067, "stop": 1796328315067}], "afters": [{"name": "ingredients_amount::<lambda>", "start": 1796328317416}], "start": 1796328315067, "stop": 1796328317416}
